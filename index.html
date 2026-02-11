@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Estefanía — Mi amor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Hero -->
+    <header class="hero">
+      <div class="hero-bg" style="background-image: url('images/foto10.png');"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-subtitle">Para ti, siempre</p>
+        <h1 class="hero-title">Estefanía,<br><span class="italic">mi amor</span></h1>
+        <p class="hero-line">Cada día contigo es un regalo.</p>
+      </div>
+      <a href="#palabras" class="hero-scroll" aria-label="Bajar">↓</a>
+    </header>
+
+    <!-- Palabras -->
+    <section id="palabras" class="section section-words">
+      <div class="container">
+        <h2 class="section-title">Palabras que te guardo</h2>
+        <div class="cards">
+          <blockquote class="card">
+            <p>No hay mapa que me lleve a otro lugar que no seas tú. Eres mi norte y mi sur.</p>
+          </blockquote>
+          <blockquote class="card">
+            <p>Contigo aprendí que el amor no es solo sentir, es elegirte todos los días.</p>
+          </blockquote>
+          <blockquote class="card">
+            <p>Tu nombre en mi boca suena a casa. Estefanía, mi amor.</p>
+          </blockquote>
+          <blockquote class="card">
+            <p>No busco perfección. Busco tu risa, tu mirada y tu mano en la mía.</p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Poema -->
+    <section class="section section-poem">
+      <div class="poem-bg" style="background-image: url('images/foto3.png');"></div>
+      <div class="poem-overlay"></div>
+      <div class="container poem-content">
+        <h2 class="section-title light">Un poema para ti</h2>
+        <div class="poem">
+          <p>Llegas con la luz de quien no sabe que ilumina,<br>
+          y en tu mirada guardo el único cielo que quiero.</p>
+          <p>No hace falta que digas nada:<br>
+          tu nombre ya es la frase más bonita que conozco.</p>
+          <p>Estefanía, mi amor,<br>
+          contigo el mundo tiene sentido.<br>
+          Gracias por existir.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="section section-gallery">
+      <div class="container">
+        <h2 class="section-title">Tú en cada momento</h2>
+        <p class="section-intro">Algunos instantes que guardo como tesoros.</p>
+        <div class="gallery">
+          <div class="gallery-item"><img src="images/foto1.png" alt="Estefanía" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/foto2.png" alt="Estefanía" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/foto3.png" alt="Estefanía" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/foto4.png" alt="Estefanía" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/foto5.png" alt="Estefanía" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/foto6.png" alt="Estefanía" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/foto7.png" alt="Estefanía" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/foto8.png" alt="Estefanía" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/foto9.png" alt="Estefanía" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/foto10.png" alt="Estefanía" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/foto11.png" alt="Estefanía" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/foto12.png" alt="Estefanía" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/foto13.png" alt="Estefanía" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/foto14.png" alt="Estefanía" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Declaración -->
+    <section class="section section-declaration">
+      <div class="container">
+        <h2 class="section-title">Te lo digo en serio</h2>
+        <div class="declaration">
+          <p>Estefanía, no es solo que me gustes. Es que contigo quiero despertar, reír, escuchar música, hablar hasta tarde y construir algo que dure.</p>
+          <p>Quiero ser quien te haga sentir segura, quien te recuerde lo importante que eres y quien esté ahí en los días buenos y en los que no lo son tanto.</p>
+          <p>Gracias por ser tú. Gracias por dejarme quererte. Eres mi amor, y esto es para ti.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cierre -->
+    <footer class="footer">
+      <div class="footer-bg" style="background-image: url('images/foto9.png');"></div>
+      <div class="footer-overlay"></div>
+      <div class="footer-content">
+        <p class="footer-text">Con todo mi cariño, para Estefanía.</p>
+        <p class="footer-heart">♥</p>
+      </div>
+    </footer>
+  </div>
+  <script>
+    document.querySelector('.hero-scroll').addEventListener('click', function(e) {
+      e.preventDefault();
+      document.getElementById('palabras').scrollIntoView({ behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>

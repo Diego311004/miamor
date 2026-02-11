@@ -1,0 +1,12 @@
+# Render - Static Site
+# https://render.com/docs/static-sites
+services:
+  - type: web
+    name: para-estefania
+    runtime: static
+    buildCommand: echo "Static site - no build"
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: public, max-age=3600
